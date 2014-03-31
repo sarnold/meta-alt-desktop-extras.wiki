@@ -1,4 +1,5 @@
 Welcome to the meta-alt-desktop-extras wiki!
+--------------------------------------------
 
 Having problems? Check the system logs and dmesg; use the github issue tracker to report a problem, request a new feature/app, or just ask a question about this layer.  For general openembedded documentation, see YoctoProject.Org_ and the wiki on OpenEmbedded.Org_.
 
