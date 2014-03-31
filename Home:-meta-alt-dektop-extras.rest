@@ -1,0 +1,7 @@
+============================================
+Welcome to the meta-alt-desktop-extras wiki!
+============================================
+
+Having a problem? Check the system logs and dmesg.  Use the issue tracker to report any problems, request features/apps, etc.
+
+[Xorg/MPD Image Info](https://github.com/sarnold/meta-raspberrypi/wiki/Raspberry-Pi-Openbox-MPD-Image-Setup)
