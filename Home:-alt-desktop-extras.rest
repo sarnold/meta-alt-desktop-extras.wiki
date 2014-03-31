@@ -1,6 +1,6 @@
 Welcome to the meta-alt-desktop-extras wiki!
 
-Having problems? Check the system logs and dmesg; use the github issue tracker to report a problem, request a new feature/app, or just ask a question about this layer.  For general openembedded documentation, see YoctoProject.Org_ and the wiki on OpenEmbedded.Org._
+Having problems? Check the system logs and dmesg; use the github issue tracker to report a problem, request a new feature/app, or just ask a question about this layer.  For general openembedded documentation, see YoctoProject.Org_ and the wiki on OpenEmbedded.Org_.
 
 Info specific to this layer and related images
 ----------------------------------------------
@@ -10,4 +10,4 @@ Most of the testing of this layer is with a slightly enhanced fork of meta-raspb
 * Local RaspberryPi wiki: https://github.com/sarnold/meta-raspberrypi/wiki
 
 .. _YoctoProject.Org: https://www.yoctoproject.org/documentation
-.. _OpenEmbedded.Org.: http://www.openembedded.org/wiki/Main_Page
+.. _OpenEmbedded.Org: http://www.openembedded.org/wiki/Main_Page
