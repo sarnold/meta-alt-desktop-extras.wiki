@@ -1,10 +1,10 @@
 Welcome to the meta-alt-desktop-extras wiki!
---------------------------------------------
+============================================
 
 Having problems? Check the system logs and dmesg; use the github issue tracker to report a problem, request a new feature/app, or just ask a question about this layer.  For raspberryipi see the upstream page on troubleshooting_.  For general openembedded documentation, see YoctoProject.Org_ and the wiki on OpenEmbedded.Org_.
 
 Info specific to this layer and related images
-----------------------------------------------
+==============================================
 
 Most of the testing of this layer is with a slightly enhanced fork of meta-raspberrypi, along with some build testing with meta-beagleboard (using the beaglebone black machine).  Most of the machine-specific tweaks have been isolated in the rpi fork but this is still a Work In Progress...  (see note above about using the issue tracker ;)
 
@@ -14,3 +14,13 @@ Most of the testing of this layer is with a slightly enhanced fork of meta-raspb
 .. _troubleshooting: https://github.com/djwillis/meta-raspberrypi/wiki/Troubleshooting
 .. _YoctoProject.Org: https://www.yoctoproject.org/documentation
 .. _OpenEmbedded.Org: http://www.openembedded.org/wiki/Main_Page
+
+What's In This Layer?
+---------------------
+
+More text
+
+Build Info and Links
+--------------------
+
+Text
