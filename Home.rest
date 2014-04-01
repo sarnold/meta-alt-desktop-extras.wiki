@@ -1,3 +1,4 @@
+============================================
 Welcome to the meta-alt-desktop-extras wiki!
 ============================================
 
@@ -39,6 +40,12 @@ Build Info and Packages
   + gnat-gcc, erlang, vala, lua, vala, guile, bison, flex, yasm, gdb,, vi, diffutils
  - network tools
   + links, irrsi, mc, smbfs, wget, curl
-*
+* xorg-openbox-image
+ - desktop apps
+  + xfmpc, pcmanfm, imagemagick, feh, mupdf, gkrellm
+ - development tools
+  + geany, gvim, leafpad
+ - network tools
+  + midori, xchat, pidgin, gnome-bluetooth
 
 More text
