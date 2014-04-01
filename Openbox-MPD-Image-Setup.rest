@@ -30,7 +30,7 @@ Below are some initial tips on what to tweak for an optimal experience.
 Initial Image Setup
 ===================
 
-There are now two images available, the main differences being the desktop interface and the sato dependency on the network manager package connman.  The openbox image includes tint2 and a minimal openbox menu setup, while the matchbox-sato image is based on a sato-themed matchbox desktop and minimal app setup (both images include the same set of basic applications listed on the above project page and image recipe).  The sato image may be useful for small displays and/or people new to Linux.
+There are now several images available, the main differences being either a console or xorg desktop  The openbox image includes tint2 and a minimal openbox menu setup, while the console image has the same set of console apps and development tools (basically anything that doesn't require X libraries).
 
 Download and expand one of the image files::
 
