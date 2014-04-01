@@ -19,7 +19,7 @@ Most of the testing of this layer is with a slightly enhanced fork of meta-raspb
 * `Network Config`__
 * `Local RaspberryPi wiki`__
 
-__ 
-__ 
-__ https://github.com/sarnold/meta-alt-desktop-extras/wiki/Openbox-MPD-Image-Setup
+__ Layer-Config
+__ Openbox-MPD-Image-Setup
+__ Network-Config
 __ https://github.com/sarnold/meta-raspberrypi/wiki
