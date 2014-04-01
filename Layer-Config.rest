@@ -15,7 +15,7 @@ Build Info and Packages
   + ext, ntfs, and vfat tools
   + rpi-gpio, rpio, and wiringpi
  - development tools and compilers
-  + gnat-gcc, erlang, vala, lua, vala, guile, bison, flex, yasm, gdb, vim, diffutils
+  + python, perl, gnat-gcc, erlang, vala, lua, guile, bison, flex, yasm, gdb, vim, diffutils
  - network tools
   + links, irrsi, mc, smbfs, wget, curl
 * xorg-openbox-image
