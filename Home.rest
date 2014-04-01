@@ -13,16 +13,32 @@ Info specific to this layer and related images
 
 Most of the testing of this layer is with a slightly enhanced fork of meta-raspberrypi, along with some build testing with meta-beagleboard (using the beaglebone black machine).  Most of the machine-specific tweaks have been isolated in the rpi fork but this is still a Work In Progress...  (see note above about using the issue tracker ;)
 
-* Xorg / MPD Image Info: https://github.com/sarnold/meta-alt-desktop-extras/wiki/Openbox-MPD-Image-Setup
-* Local RaspberryPi wiki: https://github.com/sarnold/meta-raspberrypi/wiki
+* `Xorg / MPD Image Info`__
+* `Local RaspberryPi wiki`__
 
+__ https://github.com/sarnold/meta-alt-desktop-extras/wiki/Openbox-MPD-Image-Setup
+__ https://github.com/sarnold/meta-raspberrypi/wiki
 
 What's In This Layer?
 ---------------------
 
+This layer is a combination of image recipes and configuration variables (some are rpi machine-specific, but many are just build configuration tweaks usable with other BSP layers) along with both new and modified recipes for "lightweight" images using only sysvinit and static configuration (ie, no active network managers).  Both custom console and Xorg openbox images support the same mpd and lirc setup, and contain the same set of console apps and development tools.  The default user in all images is "rpi" (password "raspberrypi").  The xorg-openbox-image.bb recipe adds a lightweight X desktop and some (hopefully) useful applications, along with a graphical login manager.
+
+Build Info and Packages
+-----------------------
+
+* console-image-plus
+ - audio
+  + alsa (using meta-raspberrypi for device/mixer config) with mpd, mpc, empcd
+  + jack (and rt-group-sched) and sox
+ - hardware and platform tools
+  + sysfs, i2c, and usb tools
+  + ext, ntfs, and vfat tools
+  + rpi-gpio, rpio, and wiringpi
+ - development tools and compilers
+  + gnat-gcc, erlang, vala, lua, vala, guile, bison, flex, yasm, gdb,, vi, diffutils
+ - network tools
+  + links, irrsi, mc, smbfs, wget, curl
+*
+
 More text
-
-Build Info and Links
---------------------
-
-Text
