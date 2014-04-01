@@ -3,8 +3,48 @@ What's In This Layer?
 
 This layer is a combination of image recipes and configuration variables (some are rpi machine-specific, but many are just build configuration tweaks usable with other BSP layers) along with both new and modified recipes for "lightweight" images using only sysvinit and static configuration (ie, no active network managers).  Both custom console and Xorg openbox images support the same mpd and lirc setup, and contain the same set of console apps and development tools.  The default user in all images is "rpi" (password "raspberrypi").  The xorg-openbox-image.bb recipe adds a lightweight X desktop and some (hopefully) useful applications, along with a graphical login manager.
 
-Build Info and Packages
------------------------
+Build Info
+----------
+
+If you plan to build from source, you'll need to clone both repositories and add both of them to bblayers.conf.  The new repo should work equally well with meta-ti (eg, beaglebone) or other machine layers.
+
+Current meta-raspberrypi and meta-alt-desktop-extras build info and layer config:
+
+::
+
+ Poky ["raspberrypi"] >>> bitbake xorg-openbox-image
+ NOTE: Started PRServer with DBfile: /home/sarnold/poky/build-rpihf/cache/prserv.sqlite3, IP: 127.0.0.1,
+ PORT: 33370, PID: 24664
+ Parsing recipes: 100% |#########################################| Time: 00:00:36
+ Parsing of 1670 .bb files complete (0 cached, 1670 parsed). 2105 targets, 47 skipped, 0 masked, 0 errors.
+ NOTE: Resolving any missing task queue dependencies
+
+ Build Configuration:
+ BB_VERSION        = "1.21.1"
+ BUILD_SYS         = "x86_64-linux"
+ NATIVELSBSTRING   = "Ubuntu-12.04"
+ TARGET_SYS        = "arm-poky-linux-gnueabi"
+ MACHINE           = "raspberrypi"
+ DISTRO            = "poky"
+ DISTRO_VERSION    = "1.5+snapshot-20140331"
+ TUNE_FEATURES     = "armv6 vfp callconvention-hard arm1176jzfs no-thumb-interwork"
+ TARGET_FPU        = "vfp"
+ meta
+ meta-yocto
+ meta-yocto-bsp    = "master:ff7023d71f7c645bd10b8473f4e12db1954c604d"
+ meta-raspberrypi  = "master:f703ee375d7c3ae9e5d6c7a62180cc4ee979026c"
+ meta-alt-desktop-extras = "master:2e5efe1cd113017e1a7f6de2d98634425b08bc32"
+ meta-erlang       = "master:986fda4a4cd3ac521897206ba39fe4d9f42e50b9"
+ meta-oe
+ meta-gnome
+ meta-networking
+ meta-filesystems
+ meta-multimedia
+ meta-efl
+ meta-xfce         = "master:c04626475be6f0e52400552d5aed044062aac4dd"
+
+Image and Package Info
+----------------------
 
 * console-image-plus
  - audio
