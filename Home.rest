@@ -37,6 +37,34 @@ Try it
 
 Each image has a minimum of ~250 MBs of free space (the actual rootfs is smaller than the card size).  The xorg image may fit on a 1 GB SD Card, but I haven't tried anything that small for a while.  The default login for all images is user "rpi", password "raspberrypi".
 
+Current image build info and layer config:
+
+::
+
+ Build Configuration:
+ BB_VERSION        = "1.21.1"
+ BUILD_SYS         = "x86_64-linux"
+ NATIVELSBSTRING   = "Ubuntu-12.04"
+ TARGET_SYS        = "arm-poky-linux-gnueabi"
+ MACHINE           = "raspberrypi"
+ DISTRO            = "poky"
+ DISTRO_VERSION    = "1.5+snapshot-20140403"
+ TUNE_FEATURES     = "armv6 vfp callconvention-hard arm1176jzfs no-thumb-interwork"
+ TARGET_FPU        = "vfp"
+ meta
+ meta-yocto
+ meta-yocto-bsp    = "master:c0ced71c6662ea501da2b61c9ba3353c3e0ea5fd"
+ meta-raspberrypi  = "master:e70fbe0b2d9bd98cfac7799c118b937179c4f3aa"
+ meta-alt-desktop-extras = "master:f0d77248d231823ad73e7b6b4e5885ab19e1e30e"
+ meta-erlang       = "master:986fda4a4cd3ac521897206ba39fe4d9f42e50b9"
+ meta-oe
+ meta-gnome
+ meta-networking
+ meta-filesystems
+ meta-multimedia
+ meta-efl
+ meta-xfce         = "master:e199c2f17963496f7627606d4a8904a808fb1a1a"
+
 .. _rpi-console-image-raspberrypi-20140403164719.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/rpi-console-image-raspberrypi-20140403164719.rootfs.rpi-sdimg.xz
 .. _console-image-plus-raspberrypi-20140401201139.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/console-image-plus-raspberrypi-20140401201139.rootfs.rpi-sdimg.xz
 .. _xorg-openbox-image-raspberrypi-20140401210331.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/xorg-openbox-image-raspberrypi-20140401210331.rootfs.rpi-sdimg.xz
