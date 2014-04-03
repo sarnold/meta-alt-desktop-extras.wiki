@@ -30,7 +30,7 @@ __ https://github.com/sarnold/meta-raspberrypi/wiki
 Try it
 ------
 
-* Current images for RaspberryPi
+* Current images
  - basic console image: rpi-console-image-raspberrypi-20140403164719.rootfs.rpi-sdimg.xz_  (>= 512 MB card)
  - enhanced console image: console-image-plus-raspberrypi-20140401201139.rootfs.rpi-sdimg.xz_  (>= 1 GB card)
  - xorg openbox image: xorg-openbox-image-raspberrypi-20140401210331.rootfs.rpi-sdimg.xz_  (>= 2 GB MB card)
