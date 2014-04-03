@@ -35,7 +35,7 @@ Try it
  - enhanced console image: console-image-plus-raspberrypi-20140401201139.rootfs.rpi-sdimg.xz_  (>= 1 GB card)
  - xorg openbox image: xorg-openbox-image-raspberrypi-20140401210331.rootfs.rpi-sdimg.xz_  (>= 2 GB MB card)
 
-Each image has a minimum of ~250 MBs of free space (the actual rootfs is smaller than the card size).  The xorg image may fit on a 1 GB SD Card, but I haven't tried anything that small for a while.
+Each image has a minimum of ~250 MBs of free space (the actual rootfs is smaller than the card size).  The xorg image may fit on a 1 GB SD Card, but I haven't tried anything that small for a while.  The default login for all images is user "rpi", password "raspberrypi".
 
 .. _rpi-console-image-raspberrypi-20140403164719.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/rpi-console-image-raspberrypi-20140403164719.rootfs.rpi-sdimg.xz
 .. _console-image-plus-raspberrypi-20140401201139.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/console-image-plus-raspberrypi-20140401201139.rootfs.rpi-sdimg.xz
