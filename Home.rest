@@ -14,6 +14,9 @@ Info specific to this layer and related images
 
 Most of the testing of this layer is in combination with a local fork of meta-raspberrypi, along with some limited build testing with meta-ti and meta-beagleboard (using the beaglebone black machine).  Most of the machine-specific tweaks have been isolated in the rpi fork but this is still a Work In Progress...  (see note above about using the issue tracker ;)
 
+Read about it
+-------------
+
 * `Layer Config and Build Info`__
 * `Xorg / MPD Image Info`__
 * `Network Config`__
@@ -23,3 +26,17 @@ __ Layer-Config
 __ Openbox-MPD-Image-Setup
 __ Network-Config
 __ https://github.com/sarnold/meta-raspberrypi/wiki
+
+Try it
+------
+
+* Current images
+ - basic console image: rpi-console-image-raspberrypi-20140403164719.rootfs.rpi-sdimg.xz_  (>= 512 MB card)
+ - enhanced console image: console-image-plus-raspberrypi-20140401201139.rootfs.rpi-sdimg.xz_  (>= 1 GB card)
+ - xorg openbox image: xorg-openbox-image-raspberrypi-20140401210331.rootfs.rpi-sdimg.xz_  (>= 2 GB MB card)
+
+Each image has a minimum of ~250 MBs of free space (the actual rootfs is smaller than the card size).  The xorg image may fit on a 1 GB SD Card, but I haven't tried anything that small for a while.
+
+.. _rpi-console-image-raspberrypi-20140403164719.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/rpi-console-image-raspberrypi-20140403164719.rootfs.rpi-sdimg.xz
+.. _console-image-plus-raspberrypi-20140401201139.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/console-image-plus-raspberrypi-20140401201139.rootfs.rpi-sdimg.xz
+.. _xorg-openbox-image-raspberrypi-20140401210331.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/xorg-openbox-image-raspberrypi-20140401210331.rootfs.rpi-sdimg.xz
