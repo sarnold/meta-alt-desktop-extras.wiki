@@ -15,17 +15,11 @@ Each image has a minimum of ~250 MBs of free space (the actual rootfs is smaller
  - List of packages: image_recipe_
  - Original project page: raspberrypi_mpd_image_
 
-New: build your own image-based custom SDK/toolchain (also, even newer, erlang packages are in the feed)
+The cross-toolchain and SDK linked above is fairly small, since it only provides basic system library support.  For building apps against a given runtime image, you would need to find and install all the required development packages into your local SDK sysroot (which is way too much work).  The answer is building a custom image-based SDK of your very own.  To build one, start by following the README and build an RPi image (eg, xorg-openbox-image).  Then do::
 
-Note the erlang recipes have been pushed back upstream to meta-erlang_
-
-The cross-toolchain and SDK linked above is fairly small, since it only provides basic system library support.  For building apps against a given runtime image, you would need to find and install all the required development packages into your local SDK sysroot (which is way too much work).  The answer is building a custom image-based SDK of your very own.  To build one, start by following the README and build an RPi image (eg, rpi-xorg-image).  Then do::
-
-$ bitbake -c populate_sdk rpi-xorg-image
+$ bitbake -c populate_sdk xorg-openbox-image
 
 (or replace the image name above with yours)
-
-The latest commits on master provide updates for dependency resolution of *-dev packages that get installed into the SDK target.  The result should appear in the build tree sdk/ directory (the compressed size of the rpi-xorg SDK is 910 MBs, whereas the normal SDK is only 150 MBs).
 
 Please use the issue tracker for reporting problems and requesting features, additional packages, etc.  
 
