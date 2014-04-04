@@ -104,6 +104,8 @@ Build details
 
 Note: The xorg desktop piece is now broken out as meta-alt-desktop-extras_.  If you plan to build from source, you'll need to clone both repositories and add both of them to bblayers.conf.  This layer should work equally well with meta-beagleboard/meta-ti and other BSP layers.
 
+.. Note:: If not using meta-raspberrypi, edit console-extras.inc and change rpiuser-account to xuser-account.
+
 Current rpi-xorg image build info and layer config:
 
 ::
