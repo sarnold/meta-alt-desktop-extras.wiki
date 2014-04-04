@@ -11,6 +11,7 @@ Each image has a minimum of ~250 MBs of free space (the actual rootfs is smaller
 
 * Extras:
  - Cross-toolchain and SDK: poky-eglibc-x86_64-meta-toolchain-gmae-arm1176jzfshf-vfp-toolchain-gmae-1.5.sh_
+(armv6 / vfp, raspberrypi compatible)
  - Package feed: rpihf-ipk_
  - List of packages: image_recipe_
  - Original project page: raspberrypi_mpd_image_
