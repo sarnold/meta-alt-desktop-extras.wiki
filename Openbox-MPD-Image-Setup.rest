@@ -10,10 +10,12 @@ This layer (used with the local fork of the meta-raspberrypi layer) contains bot
 Each image has a minimum of ~250 MBs of free space (the actual rootfs is smaller than the card size).  The xorg image may fit on a 1 GB SD Card, but I haven't tried anything that small for a while.
 
 * Extras:
- - Cross-toolchain and SDK: poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130806.sh_
+ - Cross-toolchain and SDK: poky-eglibc-x86_64-meta-toolchain-gmae-arm1176jzfshf-vfp-toolchain-gmae-1.5.sh_
  - Package feed: rpihf-ipk_
  - List of packages: image_recipe_
  - Original project page: raspberrypi_mpd_image_
+
+.. Note:: The current toolchain is slightly behind the latest images.  Check back for updates.
 
 The cross-toolchain and SDK linked above is fairly small, since it only provides basic system library support.  For building apps against a given runtime image, you would need to find and install all the required development packages into your local SDK sysroot (which is way too much work).  The answer is building a custom image-based SDK of your very own.  To build one, start by following the README and build an RPi image (eg, xorg-openbox-image).  Then do::
 
@@ -133,7 +135,7 @@ For now, see the readme_ for more info.
 .. _rpi-console-image-raspberrypi-20140403164719.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/rpi-console-image-raspberrypi-20140403164719.rootfs.rpi-sdimg.xz
 .. _console-image-plus-raspberrypi-20140401201139.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/console-image-plus-raspberrypi-20140401201139.rootfs.rpi-sdimg.xz
 .. _xorg-openbox-image-raspberrypi-20140401210331.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/xorg-openbox-image-raspberrypi-20140401210331.rootfs.rpi-sdimg.xz
-.. _poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130806.sh: http://www.gentoogeek.org/files/poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130806.sh
+.. _poky-eglibc-x86_64-meta-toolchain-gmae-arm1176jzfshf-vfp-toolchain-gmae-1.5.sh: http://www.gentoogeek.org/files/poky-eglibc-x86_64-meta-toolchain-gmae-arm1176jzfshf-vfp-toolchain-gmae-1.5.sh
 .. _rpihf-ipk: http://www.gentoogeek.org/rpihf-ipk/
 .. _raspberrypi_mpd_image: http://www.gentoogeek.org/steves_world/raspberrypi_mpd_image_html
 .. _meta-erlang: https://github.com/sarnold/meta-erlang
