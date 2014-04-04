@@ -102,7 +102,7 @@ In addition to the basic network/init setup used by the rpi-xorg image, there ar
 Build details
 -------------
 
-Note: The xorg desktop piece is now broken out as meta-alt-desktop-extras_.  If you plan to build from source, you'll need to clone both repositories and add both of them to bblayers.conf.  The new repo should work equally well with meta-ti (eg, beaglebone) or other machine layers.
+Note: The xorg desktop piece is now broken out as meta-alt-desktop-extras_.  If you plan to build from source, you'll need to clone both repositories and add both of them to bblayers.conf.  This layer should work equally well with meta-beagleboard/meta-ti and other BSP layers.
 
 Current rpi-xorg image build info and layer config:
 
