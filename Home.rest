@@ -21,11 +21,13 @@ Read about it
 * `Xorg / MPD Image Info`__
 * `Network Config`__
 * `Local RaspberryPi wiki`__
+* `Local BeagleBoard readme`__
 
 __ Layer-Config
 __ Openbox-MPD-Image-Setup
 __ Network-Config
 __ https://github.com/sarnold/meta-raspberrypi/wiki
+__ https://github.com/sarnold/meta-beagleboard
 
 Try it
 ------
