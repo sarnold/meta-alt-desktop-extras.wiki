@@ -37,9 +37,9 @@ Try it
 * Current beaglebone black images
  - enhanced console image (rootfs and and bootloader): console-image-plus-beaglebone-20140414032305.rootfs.tar.xz_
 
-Each image has a minimum of ~250 MBs of free space (the actual rootfs is smaller than the card size).  The xorg image may fit on a 1 GB SD Card, but I haven't tried anything that small for a while.  The default login for all raspberrypi images is user "rpi", password "raspberrypi".  Don't forget to set your own user and root passwords (debug images have no root password).
+Each SDCard image has a minimum of ~250 MBs of free space (the actual rootfs is smaller than the card size).  The xorg image may fit on a 1 GB SD Card, but I haven't tried anything that small for a while.  The default login for all raspberrypi images is user "rpi", password "raspberrypi".  Don't forget to set your own user and root passwords (debug images have no root password).
 
-To deploy the beaglebone black images, make a micro-SD card with a vfat boot partition and an ext4 root partition (minimum 512 MB card and 16 MB boot partition).  Copy the MLO and u-boot.img files to the boot partition and untar the console-image-plus tarball to the root partition::
+To deploy the beaglebone black image, partition and format a micro-SD card with a vfat boot partition and an ext4 root partition (minimum 512 MB card and 16 MB boot partition).  Copy the MLO and u-boot.img files to the boot partition and untar the console-image-plus tarball to the root partition::
 
  $ sudo cp MLO u-boot.img /path/to/boot
  $ sudo tar xJpf console-image-plus-beaglebone-20140414032305.rootfs.tar.xz -C /path/to/root
