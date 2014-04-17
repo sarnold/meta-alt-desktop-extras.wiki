@@ -38,6 +38,7 @@ Try it
  - xorg openbox image: xorg-openbox-image-raspberrypi-20140401210331.rootfs.rpi-sdimg.xz_  (>= 2 GB MB card)
 * Current beaglebone black images
  - enhanced console image (rootfs and and kernel): console-image-plus-beaglebone-20140414184429.rootfs.tar.xz_
+ - small hardware test image, with ltp-ddt and other test tools: hwtest-image-beaglebone-20140416182115.rootfs.tar.xz_
  - kernel and bootloader files, snapshots: bbb-images_beaglebone_
 
 Each SDCard image has a minimum of ~250 MBs of free space (the actual rootfs is smaller than the card size).  The xorg image may fit on a 1 GB SD Card, but I haven't tried anything that small for a while.  The default login for all raspberrypi images is user "rpi", password "raspberrypi".  Don't forget to set your own user and root passwords (debug images have no root password).
@@ -53,4 +54,5 @@ The above image is built from a modified meta-beagleboard fork and custom kernel
 .. _console-image-plus-raspberrypi-20140401201139.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/console-image-plus-raspberrypi-20140401201139.rootfs.rpi-sdimg.xz
 .. _xorg-openbox-image-raspberrypi-20140401210331.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/xorg-openbox-image-raspberrypi-20140401210331.rootfs.rpi-sdimg.xz
 .. _console-image-plus-beaglebone-20140414184429.rootfs.tar.xz: http://www.gentoogeek.org/files/console-image-plus-beaglebone-20140414184429.rootfs.tar.xz
+.. _hwtest-image-beaglebone-20140416182115.rootfs.tar.xz: http://www.gentoogeek.org/files/hwtest-image-beaglebone-20140416182115.rootfs.tar.xz
 .. _bbb-images_beaglebone: http://www.gentoogeek.org/bbb-images/beaglebone/
