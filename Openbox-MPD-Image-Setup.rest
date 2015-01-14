@@ -19,7 +19,7 @@ Each image has a minimum of ~250 MBs of free space (the actual rootfs is smaller
 
 The cross-toolchain and SDK linked above is fairly small, since it only provides basic system library support.  For building apps against a given runtime image, you would need to find and install all the required development packages into your local SDK sysroot (which is way too much work).  The answer is building a custom image-based SDK of your very own.  To build one, start by following the README and build an RPi image (eg, xorg-openbox-image).  Then do::
 
-$ bitbake -c populate_sdk xorg-openbox-image
+ $ bitbake -c populate_sdk xorg-openbox-image
 
 (or replace the image name above with yours)
 
@@ -34,22 +34,22 @@ There are now several images available, the main differences being either a cons
 
 Download and expand one of the image files::
 
-$ wget http://www.gentoogeek.org/files/rpi-xorg-image-raspberrypi-<image_date_stamp>.rootfs.rpi-sdimg.xz
-$ xz rpi-*
+ $ wget http://www.gentoogeek.org/files/rpi-xorg-image-raspberrypi-<image_date_stamp>.rootfs.rpi-sdimg.xz
+ $ xz rpi-*
 
 Copy the image file to the card::
 
-$ sudo dd if=rpi-xorg-image-raspberrypi-<image_date_stamp>.rootfs.rpi-sdimg of=/dev/sdX bs=4M
+ $ sudo dd if=rpi-xorg-image-raspberrypi-<image_date_stamp>.rootfs.rpi-sdimg of=/dev/sdX bs=4M
 
-where /dev/sdX is your card reader device.  You can start the network interfaces manually on first boot
+where /dev/sdX is your card reader device.  You can start the network interfaces manually on first boot::
 
-$ ifup -a
+ $ ifup -a
 
 or just reboot and the network should come up normally after the first boot.  Login as the default user "rpi" with password "raspberrypi" and don't forget to change your password.  The rpi user belongs to the sudo group so "sudo -i" will switch to the root user.  Add groups as needed.
 
 The default ethernet interface config for all images is DHCP on eth0; to change it, edit the interfaces file on the xorg image or wrestle connman on the sato image.  If you don't have the IR sensor, then you can disable the lirc daemons::
 
-$ update-rc.d -f [lircd|lircexec] remove
+ $ update-rc.d -f [lircd|lircexec] remove
 
 Alternate image writing tool:
 
@@ -90,8 +90,8 @@ Poky system config
 
 The current OpenEmbedded build system (with or without Yocto/Poky) is designed to build any of several distributions, or even a custom "distro-less" build.  The current builds linked above are based on the default "Poky" distribution and are built off the master branches of all repos.  The packaging tools are based on a simplified interface to a deb-style package format.  The packages use the suffix ".ipk" and the primary package manager tool is "opkg" (note: the two different images use the same package feed, so you can always install the available packages into either image).  Think of opkg as a simple version of apt-get and it should be fairly straight-forward.  For example, the first thing you should do after you boot the Pi with an active Internet connection is::
 
-$ sudo opkg update
-$ sudo opkg upgrade
+ $ sudo opkg update
+ $ sudo opkg upgrade
 
 Typing "opkg" with no arguments will give a list of commands and options (pipe the output to grep when using the "list" or "list-installed" options).  The following pages provide some additional system configuration details:
 
